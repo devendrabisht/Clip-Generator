@@ -1,0 +1,8 @@
+{
+  "name": "ClipGenius AI",
+  "description": "AI-powered YouTube Shorts and Reels generator with automatic highlight detection and social scheduling.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
